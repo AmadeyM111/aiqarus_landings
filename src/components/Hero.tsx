@@ -1,11 +1,10 @@
 import { motion } from 'framer-motion';
-import { ArrowDown, Sparkles, BookOpen, Scale, BarChart3 } from 'lucide-react';
 import { heroStats } from '../data/mockData';
 
 const branches = [
-  { icon: BookOpen, label: 'Контент → EdTech', color: 'from-indigo-500/20 to-indigo-500/5 border-indigo-500/30' },
-  { icon: Scale, label: 'LegalTech AI', color: 'from-sky-500/20 to-sky-500/5 border-sky-500/30' },
-  { icon: BarChart3, label: 'AI-автоматизация', color: 'from-emerald-500/20 to-emerald-500/5 border-emerald-500/30' },
+  { label: 'Контент → EdTech', color: 'from-[#7C5CFC]/20 to-[#7C5CFC]/5 border-[#7C5CFC]/30' },
+  { label: 'LegalTech AI', color: 'from-[#2DA8A8]/20 to-[#2DA8A8]/5 border-[#2DA8A8]/30' },
+  { label: 'AI-автоматизация', color: 'from-[#E06C50]/20 to-[#E06C50]/5 border-[#E06C50]/30' },
 ];
 
 export default function Hero() {
@@ -19,15 +18,15 @@ export default function Hero() {
           className="absolute inset-0"
           style={{
             backgroundImage:
-              'linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px)',
+              'linear-gradient(rgba(255,255,255,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.06) 1px, transparent 1px)',
             backgroundSize: '60px 60px',
           }}
         />
       </div>
 
-      <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-indigo-500/15 rounded-full blur-3xl" />
-      <div className="absolute bottom-1/3 right-1/4 w-80 h-80 bg-emerald-500/10 rounded-full blur-3xl" />
-      <div className="absolute top-1/2 right-1/3 w-64 h-64 bg-sky-500/10 rounded-full blur-3xl" />
+      <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-[#7C5CFC]/10 rounded-full blur-3xl" />
+      <div className="absolute bottom-1/3 right-1/4 w-80 h-80 bg-[#E06C50]/8 rounded-full blur-3xl" />
+      <div className="absolute top-1/2 right-1/3 w-64 h-64 bg-[#2DA8A8]/8 rounded-full blur-3xl" />
 
       <div className="relative z-10 max-w-5xl mx-auto px-6 text-center">
         <motion.div
@@ -36,7 +35,6 @@ export default function Hero() {
           transition={{ duration: 0.7, delay: 0.2 }}
         >
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-white/90 text-sm mb-8">
-            <Sparkles size={14} className="text-amber-300" />
             Три ветви роста: от контента к AI-трансформации бизнеса
           </div>
         </motion.div>
@@ -49,7 +47,7 @@ export default function Hero() {
         >
           Экосистема
           <br />
-          <span className="bg-gradient-to-r from-indigo-300 via-sky-300 to-emerald-300 bg-clip-text text-transparent">
+          <span className="bg-gradient-to-r from-[#7C5CFC] via-[#2DA8A8] to-[#E06C50] bg-clip-text text-transparent">
             AI-продуктов
           </span>
         </motion.h1>
@@ -78,9 +76,8 @@ export default function Hero() {
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.4, delay: 0.7 + i * 0.1 }}
-              className={`flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r ${b.color} border backdrop-blur-sm text-white/90 text-sm font-medium`}
+              className={`px-5 py-2.5 rounded-xl bg-gradient-to-r ${b.color} border backdrop-blur-sm text-white/90 text-sm font-medium`}
             >
-              <b.icon size={16} />
               {b.label}
             </motion.div>
           ))}
@@ -98,7 +95,6 @@ export default function Hero() {
             className="inline-flex items-center gap-2 px-8 py-3.5 bg-white text-primary font-semibold rounded-xl transition-all no-underline shadow-lg hover:shadow-xl hover:scale-[1.02]"
           >
             Смотреть продукты
-            <ArrowDown size={18} />
           </a>
           <a
             href="#investor-deck"

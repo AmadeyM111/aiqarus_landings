@@ -34,7 +34,7 @@ export default function Header() {
     >
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
         <a href="#hero" className="flex items-center gap-2 no-underline">
-          <div className="w-8 h-8 bg-gradient-to-br from-indigo-500 via-sky-500 to-emerald-500 rounded-lg flex items-center justify-center">
+          <div className="w-8 h-8 bg-gradient-to-br from-[#7C5CFC] via-[#2DA8A8] to-[#E06C50] rounded-lg flex items-center justify-center">
             <span className="text-white font-bold text-xs">AI</span>
           </div>
           <span className={`font-bold text-lg tracking-tight transition-colors ${scrolled ? 'text-text-primary' : 'text-white'}`}>

@@ -1,25 +1,25 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #1e3a5f;
-  --color-primary-light: #2c5282;
-  --color-primary-dark: #142b47;
-  --color-accent: #38b2ac;
-  --color-accent-light: #4fd1c5;
-  --color-accent-dark: #2c9e98;
-  --color-surface: #f7fafc;
-  --color-surface-dark: #0f172a;
+  --color-primary: #1b1b2f;
+  --color-primary-light: #2a2a45;
+  --color-primary-dark: #0f0f1a;
+  --color-accent: #e06c50;
+  --color-accent-light: #ee8a72;
+  --color-accent-dark: #c45a40;
+  --color-surface: #faf9f6;
+  --color-surface-dark: #0f0f1a;
   --color-surface-card: #ffffff;
-  --color-surface-card-dark: #1e293b;
-  --color-text-primary: #1a202c;
-  --color-text-secondary: #718096;
-  --color-text-dark: #f1f5f9;
-  --color-text-dark-secondary: #94a3b8;
-  --color-border: #e2e8f0;
-  --color-border-dark: #334155;
-  --color-positive: #48bb78;
-  --color-negative: #f56565;
-  --color-warning: #ecc94b;
+  --color-surface-card-dark: #1e1e32;
+  --color-text-primary: #1a1a2e;
+  --color-text-secondary: #6b6b80;
+  --color-text-dark: #f0ede8;
+  --color-text-dark-secondary: #9a9aab;
+  --color-border: #e8e6e1;
+  --color-border-dark: #2e2e45;
+  --color-positive: #4caf82;
+  --color-negative: #e05555;
+  --color-warning: #d4a940;
 
   --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
   --font-heading: 'Inter', system-ui, -apple-system, sans-serif;
